@@ -1,0 +1,4 @@
+const SYSTEM_CONTEXT_PATH = process.env.FARM_SYSTEM_CONTEXT_PATH;
+
+// @ts-ignore
+window['SYSTEM_CONTEXT_PATH'] = SYSTEM_CONTEXT_PATH;
